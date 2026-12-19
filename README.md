@@ -51,7 +51,7 @@ I want to play in the future.
 
 ## Live Website
 
-Deployment URL coming soon.
+Deployment URL(https://game-collection-7zcg.onrender.com)
 
 ## Developer
 
