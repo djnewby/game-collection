@@ -1,0 +1,55 @@
+<%- include("partials/header") %>
+
+<section>
+    <h1><%= pageTitle %></h1>
+
+    <p>
+        Have a favorite video game?
+        Fill out the form below and tell me why I should play it!
+    </p>
+
+    <form action="/recommend" method="POST">
+
+        <p>
+            <label for="gameTitle">Game Title</label>
+            <input type="text"
+                   id="gameTitle"
+                   name="gameTitle"
+                   placeholder="Enter a game title"
+                   required>
+        </p>
+
+        <p>
+            <label for="genre">Game Genre</label>
+
+            <select id="genre" name="genre" required>
+                <option value="">Select a Genre</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Sports">Sports</option>
+                <option value="Racing">Racing</option>
+                <option value="Role-Playing">Role-Playing</option>
+                <option value="Strategy">Strategy</option>
+                <option value="First-Person Shooter">First-Person Shooter</option>
+                <option value="Other">Other</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="reason">Why Do You Recommend It?</label>
+
+            <textarea id="reason"
+                      name="reason"
+                      rows="5"
+                      placeholder="Tell me why I should play this game..."
+                      required></textarea>
+        </p>
+
+        <button type="submit">
+            Submit Recommendation
+        </button>
+
+    </form>
+</section>
+
+<%- include("partials/footer") %>

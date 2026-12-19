@@ -1,0 +1,43 @@
+<%- include("partials/header") %>
+
+<section>
+    <h1><%= pageTitle %></h1>
+
+    <p>These are the games I want to play in the future.</p>
+
+    <p class="game-count">
+        Total Wishlist Games: <strong><%= games.length %></strong>
+    </p>
+
+    <div class="game-list">
+
+        <% games.forEach(game => { %>
+
+            <div class="game">
+
+                <img
+                    src="<%= game.image %>"
+                    alt="<%= game.title %>"
+                    class="game-image"
+                >
+
+                <h3><%= game.title %></h3>
+
+                <p><strong>Genre:</strong> <%= game.genre %></p>
+
+                <p><strong>Platform:</strong> <%= game.platform %></p>
+
+                <p><strong>Status:</strong> <%= game.status %></p>
+
+            </div>
+
+        <% }); %>
+
+        <% if (games.length === 0) { %>
+            <p>Your wishlist is currently empty.</p>
+        <% } %>
+
+    </div>
+</section>
+
+<%- include("partials/footer") %>

@@ -1,0 +1,178 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+/* Shared Header */
+body > header {
+    background-color: #342e88;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+body > header h1 {
+    color: white;
+    margin: 0 0 10px;
+}
+
+body > header p {
+    margin: 10px 0;
+}
+
+/* Shared Navigation */
+header nav {
+    margin-top: 20px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #d4ccff;
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Headings */
+h1 {
+    color: #342e88;
+}
+
+h2 {
+    color: #5146c7;
+}
+
+/* Lists */
+ul {
+    line-height: 1.8;
+}
+
+/* Game Images */
+.game-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Game Card Cover Images */
+.game .game-image {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    margin: 0 0 15px;
+    border-radius: 8px;
+}
+
+/* Game Count */
+.game-count {
+    background-color: #e8e5ff;
+    color: #342e88;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 18px;
+    display: inline-block;
+}
+
+/* Game Collection */
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.game {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.game:hover {
+    transform: translateY(-5px);
+}
+
+.game h3 {
+    color: #342e88;
+    margin-top: 0;
+}
+
+.game p {
+    margin: 8px 0;
+    color: #334155;
+}
+
+/* Shared Footer */
+body > footer {
+    background-color: #342e88;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+body > footer p {
+    margin: 5px 0;
+}
+/* Error Page Styling */
+.error-page {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.error-page h1 {
+    font-size: 42px;
+    color: #342e88;
+    margin-bottom: 15px;
+}
+
+.error-page h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.error-page p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.error-button {
+    display: inline-block;
+    background-color: #342e88;
+    color: white;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.error-button:hover {
+    background-color: #5148ad;
+}
